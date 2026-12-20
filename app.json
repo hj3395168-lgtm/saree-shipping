@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "السريع للشحن",
+    "slug": "saree-shipping",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.sareeshipping.app",
+      "versionCode": 1
+    }
+  }
+}
